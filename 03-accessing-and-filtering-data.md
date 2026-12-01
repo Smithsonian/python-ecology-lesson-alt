@@ -851,16 +851,16 @@ surveys.sample()
   </thead>
   <tbody>
     <tr>
-      <th>30880</th>
-      <td>30881</td>
-      <td>6</td>
-      <td>4</td>
-      <td>2000</td>
-      <td>14</td>
-      <td>DM</td>
-      <td>M</td>
-      <td>34.0</td>
-      <td>24.0</td>
+      <th>34820</th>
+      <td>34821</td>
+      <td>10</td>
+      <td>5</td>
+      <td>2002</td>
+      <td>12</td>
+      <td>PB</td>
+      <td>F</td>
+      <td>27.0</td>
+      <td>26.0</td>
     </tr>
   </tbody>
 </table>

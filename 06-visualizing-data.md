@@ -166,84 +166,84 @@ rodents.sample(5)
   </thead>
   <tbody>
     <tr>
-      <th>19045</th>
-      <td>22929</td>
-      <td>10</td>
-      <td>29</td>
-      <td>1995</td>
-      <td>10</td>
-      <td>RM</td>
-      <td>F</td>
-      <td>17.0</td>
-      <td>11.0</td>
-      <td>Reithrodontomys</td>
-      <td>megalotis</td>
-      <td>Rodent</td>
-      <td>Rodent Exclosure</td>
-    </tr>
-    <tr>
-      <th>27141</th>
-      <td>31626</td>
-      <td>12</td>
-      <td>22</td>
-      <td>2000</td>
-      <td>2</td>
-      <td>PB</td>
-      <td>M</td>
-      <td>26.0</td>
-      <td>38.0</td>
-      <td>Chaetodipus</td>
-      <td>baileyi</td>
-      <td>Rodent</td>
-      <td>Control</td>
-    </tr>
-    <tr>
-      <th>28921</th>
-      <td>33608</td>
+      <th>6287</th>
+      <td>8342</td>
+      <td>9</td>
+      <td>11</td>
+      <td>1983</td>
       <td>3</td>
-      <td>13</td>
-      <td>2002</td>
-      <td>17</td>
+      <td>OL</td>
+      <td>M</td>
+      <td>20.0</td>
+      <td>32.0</td>
+      <td>Onychomys</td>
+      <td>leucogaster</td>
+      <td>Rodent</td>
+      <td>Long-term Krat Exclosure</td>
+    </tr>
+    <tr>
+      <th>6953</th>
+      <td>9059</td>
+      <td>5</td>
+      <td>12</td>
+      <td>1984</td>
+      <td>18</td>
+      <td>DM</td>
+      <td>F</td>
+      <td>35.0</td>
+      <td>47.0</td>
+      <td>Dipodomys</td>
+      <td>merriami</td>
+      <td>Rodent</td>
+      <td>Short-term Krat Exclosure</td>
+    </tr>
+    <tr>
+      <th>2413</th>
+      <td>3483</td>
+      <td>11</td>
+      <td>9</td>
+      <td>1980</td>
+      <td>14</td>
       <td>DM</td>
       <td>M</td>
       <td>36.0</td>
-      <td>50.0</td>
+      <td>47.0</td>
       <td>Dipodomys</td>
       <td>merriami</td>
       <td>Rodent</td>
       <td>Control</td>
     </tr>
     <tr>
-      <th>1035</th>
-      <td>1521</td>
-      <td>12</td>
-      <td>3</td>
+      <th>618</th>
+      <td>1038</td>
+      <td>7</td>
+      <td>7</td>
       <td>1978</td>
-      <td>6</td>
-      <td>DS</td>
+      <td>20</td>
+      <td>DM</td>
       <td>F</td>
-      <td>52.0</td>
-      <td>113.0</td>
+      <td>33.0</td>
+      <td>32.0</td>
       <td>Dipodomys</td>
-      <td>spectabilis</td>
+      <td>merriami</td>
       <td>Rodent</td>
       <td>Short-term Krat Exclosure</td>
     </tr>
     <tr>
-      <th>30000</th>
-      <td>34761</td>
+      <th>1484</th>
+      <td>2092</td>
       <td>10</td>
-      <td>5</td>
-      <td>2002</td>
-      <td>1</td>
-      <td>PP</td>
-      <td>F</td>
-      <td>22.0</td>
-      <td>10.0</td>
-      <td>Chaetodipus</td>
-      <td>penicillatus</td>
+      <td>24</td>
+      <td>1979</td>
+      <td>19</td>
+      <td>PE</td>
+      <td>M</td>
+      <td>19.0</td>
+      <td>19.0</td>
+      <td>Peromyscus</td>
+      <td>eremicus</td>
       <td>Rodent</td>
-      <td>Spectab exclosure</td>
+      <td>Long-term Krat Exclosure</td>
     </tr>
   </tbody>
 </table>
