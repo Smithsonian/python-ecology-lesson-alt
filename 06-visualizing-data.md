@@ -166,84 +166,84 @@ rodents.sample(5)
   </thead>
   <tbody>
     <tr>
-      <th>16649</th>
-      <td>20098</td>
-      <td>7</td>
-      <td>3</td>
-      <td>1992</td>
-      <td>17</td>
-      <td>PP</td>
-      <td>M</td>
-      <td>20.0</td>
-      <td>13.0</td>
-      <td>Chaetodipus</td>
-      <td>penicillatus</td>
+      <th>3361</th>
+      <td>4857</td>
+      <td>10</td>
+      <td>1</td>
+      <td>1981</td>
+      <td>4</td>
+      <td>DS</td>
+      <td>F</td>
+      <td>52.0</td>
+      <td>146.0</td>
+      <td>Dipodomys</td>
+      <td>spectabilis</td>
       <td>Rodent</td>
       <td>Control</td>
     </tr>
     <tr>
-      <th>18908</th>
-      <td>22786</td>
-      <td>9</td>
-      <td>24</td>
-      <td>1995</td>
-      <td>3</td>
-      <td>PP</td>
+      <th>16164</th>
+      <td>19551</td>
+      <td>1</td>
+      <td>8</td>
+      <td>1992</td>
+      <td>1</td>
+      <td>DO</td>
+      <td>M</td>
+      <td>35.0</td>
+      <td>31.0</td>
+      <td>Dipodomys</td>
+      <td>ordii</td>
+      <td>Rodent</td>
+      <td>Spectab exclosure</td>
+    </tr>
+    <tr>
+      <th>10647</th>
+      <td>13314</td>
+      <td>8</td>
+      <td>26</td>
+      <td>1987</td>
+      <td>8</td>
+      <td>DM</td>
+      <td>M</td>
+      <td>37.0</td>
+      <td>45.0</td>
+      <td>Dipodomys</td>
+      <td>merriami</td>
+      <td>Rodent</td>
+      <td>Control</td>
+    </tr>
+    <tr>
+      <th>30045</th>
+      <td>34810</td>
+      <td>10</td>
+      <td>5</td>
+      <td>2002</td>
+      <td>19</td>
+      <td>PE</td>
       <td>F</td>
-      <td>21.0</td>
-      <td>17.0</td>
-      <td>Chaetodipus</td>
-      <td>penicillatus</td>
+      <td>22.0</td>
+      <td>25.0</td>
+      <td>Peromyscus</td>
+      <td>eremicus</td>
       <td>Rodent</td>
       <td>Long-term Krat Exclosure</td>
     </tr>
     <tr>
-      <th>300</th>
-      <td>572</td>
-      <td>1</td>
-      <td>10</td>
-      <td>1978</td>
-      <td>18</td>
-      <td>DM</td>
-      <td>M</td>
-      <td>38.0</td>
-      <td>51.0</td>
+      <th>15067</th>
+      <td>18316</td>
+      <td>2</td>
+      <td>16</td>
+      <td>1991</td>
+      <td>24</td>
+      <td>DO</td>
+      <td>F</td>
+      <td>35.0</td>
+      <td>59.0</td>
       <td>Dipodomys</td>
-      <td>merriami</td>
-      <td>Rodent</td>
-      <td>Short-term Krat Exclosure</td>
-    </tr>
-    <tr>
-      <th>11801</th>
-      <td>14618</td>
-      <td>6</td>
-      <td>12</td>
-      <td>1988</td>
-      <td>5</td>
-      <td>PE</td>
-      <td>M</td>
-      <td>20.0</td>
-      <td>16.0</td>
-      <td>Peromyscus</td>
-      <td>eremicus</td>
+      <td>ordii</td>
       <td>Rodent</td>
       <td>Rodent Exclosure</td>
-    </tr>
-    <tr>
-      <th>5219</th>
-      <td>7186</td>
-      <td>1</td>
-      <td>12</td>
-      <td>1983</td>
-      <td>11</td>
-      <td>DM</td>
-      <td>M</td>
-      <td>36.0</td>
-      <td>43.0</td>
-      <td>Dipodomys</td>
-      <td>merriami</td>
-      <td>Rodent</td>
-      <td>Control</td>
     </tr>
   </tbody>
 </table>
