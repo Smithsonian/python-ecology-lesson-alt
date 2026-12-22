@@ -166,84 +166,84 @@ rodents.sample(5)
   </thead>
   <tbody>
     <tr>
-      <th>3361</th>
-      <td>4857</td>
+      <th>19006</th>
+      <td>22889</td>
       <td>10</td>
-      <td>1</td>
-      <td>1981</td>
-      <td>4</td>
-      <td>DS</td>
+      <td>28</td>
+      <td>1995</td>
+      <td>17</td>
+      <td>PF</td>
       <td>F</td>
-      <td>52.0</td>
-      <td>146.0</td>
-      <td>Dipodomys</td>
-      <td>spectabilis</td>
+      <td>15.0</td>
+      <td>9.0</td>
+      <td>Perognathus</td>
+      <td>flavus</td>
       <td>Rodent</td>
       <td>Control</td>
     </tr>
     <tr>
-      <th>16164</th>
-      <td>19551</td>
-      <td>1</td>
-      <td>8</td>
-      <td>1992</td>
-      <td>1</td>
-      <td>DO</td>
-      <td>M</td>
-      <td>35.0</td>
-      <td>31.0</td>
-      <td>Dipodomys</td>
-      <td>ordii</td>
+      <th>15407</th>
+      <td>18707</td>
+      <td>5</td>
+      <td>14</td>
+      <td>1991</td>
+      <td>14</td>
+      <td>RM</td>
+      <td>F</td>
+      <td>16.0</td>
+      <td>11.0</td>
+      <td>Reithrodontomys</td>
+      <td>megalotis</td>
       <td>Rodent</td>
-      <td>Spectab exclosure</td>
+      <td>Control</td>
     </tr>
     <tr>
-      <th>10647</th>
-      <td>13314</td>
-      <td>8</td>
-      <td>26</td>
-      <td>1987</td>
-      <td>8</td>
+      <th>14116</th>
+      <td>17243</td>
+      <td>2</td>
+      <td>25</td>
+      <td>1990</td>
+      <td>11</td>
       <td>DM</td>
-      <td>M</td>
-      <td>37.0</td>
-      <td>45.0</td>
+      <td>F</td>
+      <td>35.0</td>
+      <td>46.0</td>
       <td>Dipodomys</td>
       <td>merriami</td>
       <td>Rodent</td>
       <td>Control</td>
     </tr>
     <tr>
-      <th>30045</th>
-      <td>34810</td>
-      <td>10</td>
+      <th>1245</th>
+      <td>1811</td>
       <td>5</td>
-      <td>2002</td>
-      <td>19</td>
-      <td>PE</td>
-      <td>F</td>
-      <td>22.0</td>
-      <td>25.0</td>
-      <td>Peromyscus</td>
-      <td>eremicus</td>
-      <td>Rodent</td>
-      <td>Long-term Krat Exclosure</td>
-    </tr>
-    <tr>
-      <th>15067</th>
-      <td>18316</td>
-      <td>2</td>
-      <td>16</td>
-      <td>1991</td>
-      <td>24</td>
+      <td>29</td>
+      <td>1979</td>
+      <td>17</td>
       <td>DO</td>
-      <td>F</td>
-      <td>35.0</td>
-      <td>59.0</td>
+      <td>M</td>
+      <td>33.0</td>
+      <td>29.0</td>
       <td>Dipodomys</td>
       <td>ordii</td>
       <td>Rodent</td>
-      <td>Rodent Exclosure</td>
+      <td>Control</td>
+    </tr>
+    <tr>
+      <th>23754</th>
+      <td>27997</td>
+      <td>5</td>
+      <td>29</td>
+      <td>1998</td>
+      <td>3</td>
+      <td>PP</td>
+      <td>M</td>
+      <td>21.0</td>
+      <td>19.0</td>
+      <td>Chaetodipus</td>
+      <td>penicillatus</td>
+      <td>Rodent</td>
+      <td>Long-term Krat Exclosure</td>
     </tr>
   </tbody>
 </table>
