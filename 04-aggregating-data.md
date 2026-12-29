@@ -358,7 +358,7 @@ surveys.groupby("species_id")
 ```{.output}
 ```
 
-<pandas.api.typing.DataFrameGroupBy object at 0x7ff8f45b3e00>
+<pandas.api.typing.DataFrameGroupBy object at 0x7f3a403c8830>
 
 The `groupby()` methods returns a special object that includes the rows
 associated with each species_id, but we wouldn't know that based on the
@@ -1853,7 +1853,7 @@ px.scatter(surveys, x="weight", y="hindfoot_length", color="species_id")
 ```{.output}
 ```
 
-<embed src="files/fig-e8a7f1d1b909859ffa1371a04f3c2f8c.html" width=760 height=570>
+<embed src="files/fig-2c1727ce68b973837c9eb5065f8003c8.html" width=760 height=570>
 
 Now we have a much more colorful plot that shows more clearly how the
 sizes of individual species produce some of the patterns we noted
@@ -1875,7 +1875,7 @@ px.box(surveys, x="species_id", y="hindfoot_length", color="species_id")
 ```{.output}
 ```
 
-<embed src="files/fig-e2f57ab732edc5d04c63b5816f5ab9a2.html" width=760 height=570>
+<embed src="files/fig-17cc727faadc72facf262c80c464ebf6.html" width=760 height=570>
 
 By default, this plot includes boxes (which show the distribution of
 each species) and points (for outliers). When we hover over any of the

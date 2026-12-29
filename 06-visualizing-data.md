@@ -166,84 +166,84 @@ rodents.sample(5)
   </thead>
   <tbody>
     <tr>
-      <th>19006</th>
-      <td>22889</td>
-      <td>10</td>
-      <td>28</td>
-      <td>1995</td>
-      <td>17</td>
-      <td>PF</td>
-      <td>F</td>
-      <td>15.0</td>
-      <td>9.0</td>
-      <td>Perognathus</td>
-      <td>flavus</td>
-      <td>Rodent</td>
-      <td>Control</td>
-    </tr>
-    <tr>
-      <th>15407</th>
-      <td>18707</td>
-      <td>5</td>
-      <td>14</td>
-      <td>1991</td>
-      <td>14</td>
-      <td>RM</td>
-      <td>F</td>
-      <td>16.0</td>
-      <td>11.0</td>
-      <td>Reithrodontomys</td>
-      <td>megalotis</td>
-      <td>Rodent</td>
-      <td>Control</td>
-    </tr>
-    <tr>
-      <th>14116</th>
-      <td>17243</td>
-      <td>2</td>
-      <td>25</td>
-      <td>1990</td>
-      <td>11</td>
+      <th>7272</th>
+      <td>9422</td>
+      <td>8</td>
+      <td>1</td>
+      <td>1984</td>
+      <td>4</td>
       <td>DM</td>
       <td>F</td>
-      <td>35.0</td>
-      <td>46.0</td>
+      <td>33.0</td>
+      <td>39.0</td>
       <td>Dipodomys</td>
       <td>merriami</td>
       <td>Rodent</td>
       <td>Control</td>
     </tr>
     <tr>
-      <th>1245</th>
-      <td>1811</td>
-      <td>5</td>
-      <td>29</td>
-      <td>1979</td>
-      <td>17</td>
-      <td>DO</td>
+      <th>25617</th>
+      <td>29982</td>
+      <td>11</td>
+      <td>6</td>
+      <td>1999</td>
+      <td>21</td>
+      <td>PB</td>
       <td>M</td>
-      <td>33.0</td>
-      <td>29.0</td>
-      <td>Dipodomys</td>
-      <td>ordii</td>
-      <td>Rodent</td>
-      <td>Control</td>
-    </tr>
-    <tr>
-      <th>23754</th>
-      <td>27997</td>
-      <td>5</td>
-      <td>29</td>
-      <td>1998</td>
-      <td>3</td>
-      <td>PP</td>
-      <td>M</td>
-      <td>21.0</td>
-      <td>19.0</td>
+      <td>26.0</td>
+      <td>37.0</td>
       <td>Chaetodipus</td>
-      <td>penicillatus</td>
+      <td>baileyi</td>
       <td>Rodent</td>
       <td>Long-term Krat Exclosure</td>
+    </tr>
+    <tr>
+      <th>4224</th>
+      <td>5797</td>
+      <td>4</td>
+      <td>29</td>
+      <td>1982</td>
+      <td>15</td>
+      <td>NL</td>
+      <td>M</td>
+      <td>31.0</td>
+      <td>129.0</td>
+      <td>Neotoma</td>
+      <td>albigula</td>
+      <td>Rodent</td>
+      <td>Long-term Krat Exclosure</td>
+    </tr>
+    <tr>
+      <th>14108</th>
+      <td>17235</td>
+      <td>2</td>
+      <td>25</td>
+      <td>1990</td>
+      <td>5</td>
+      <td>RM</td>
+      <td>M</td>
+      <td>17.0</td>
+      <td>11.0</td>
+      <td>Reithrodontomys</td>
+      <td>megalotis</td>
+      <td>Rodent</td>
+      <td>Rodent Exclosure</td>
+    </tr>
+    <tr>
+      <th>16035</th>
+      <td>19411</td>
+      <td>12</td>
+      <td>7</td>
+      <td>1991</td>
+      <td>2</td>
+      <td>OL</td>
+      <td>F</td>
+      <td>20.0</td>
+      <td>24.0</td>
+      <td>Onychomys</td>
+      <td>leucogaster</td>
+      <td>Rodent</td>
+      <td>Control</td>
     </tr>
   </tbody>
 </table>
@@ -319,7 +319,7 @@ px.scatter(rodents, x="weight", y="hindfoot_length")
 ```{.output}
 ```
 
-<embed src="files/fig-aee5b12b4d546ad2fb36ae5b1b7ae734.html" width=760 height=570>
+<embed src="files/fig-43507f55f78ca8f31ea14b4375a9808a.html" width=760 height=570>
 
 Before diving into the content of this plot, let's take a quick look at
 the interactive elements plotly makes available. When we hover over a
@@ -382,7 +382,7 @@ px.scatter(rodents, x="weight", y="hindfoot_length", opacity=0.2)
 ```{.output}
 ```
 
-<embed src="files/fig-2ea380467ef41e407d6595d267356215.html" width=760 height=570>
+<embed src="files/fig-ce0a69a23dd3ee29203ec8a41fab254e.html" width=760 height=570>
 
 With the points now partially transparent, the places where they overlap
 are more obvious, and we can see several clusters. To get a better sense
@@ -406,7 +406,7 @@ px.scatter(rodents, x="weight", y="hindfoot_length", color="genus", opacity=0.2)
 ```{.output}
 ```
 
-<embed src="files/fig-67c38e2404d64c310764f34789e9c18a.html" width=760 height=570>
+<embed src="files/fig-775d6aa5ebdcd34238a0e0dc29b1c084.html" width=760 height=570>
 
 ## Choosing colors
 
@@ -432,7 +432,7 @@ px.colors.qualitative.swatches()
 ```{.output}
 ```
 
-<embed src="files/fig-b514899319f11d09cb6c0e40b6de0f72.html" width=760 height=570>
+<embed src="files/fig-883054f69243ca5052b74205c173bcfc.html" width=760 height=570>
 
 In the spirit of effective communication with a wide audience, we will
 use `px.colors.qualitative.Safe`, a colorblind-safe palette. Because we
@@ -463,7 +463,7 @@ px.scatter(
 ```{.output}
 ```
 
-<embed src="files/fig-e2fb8374259fa10a6522be83573edbdf.html" width=760 height=570>
+<embed src="files/fig-6a33518691728b377b391c740ccaa406.html" width=760 height=570>
 
 ## Sorting data
 
@@ -531,7 +531,7 @@ px.scatter(
 ```{.output}
 ```
 
-<embed src="files/fig-efaf460db80ed2ca7f918a182358e493.html" width=760 height=570>
+<embed src="files/fig-b95f9f15f5e54496b01d837537d39bb7.html" width=760 height=570>
 
 Note that the colors in the plot have also changed. Colors are assigned
 based on the same category order used by the legend.
@@ -574,7 +574,7 @@ px.scatter(
 ```{.output}
 ```
 
-<embed src="files/fig-cc6db530dd9a67481de5824e38f30e0f.html" width=760 height=570>
+<embed src="files/fig-d566d0e438a65cad70bd9ac41743e3fc.html" width=760 height=570>
 
 ## Create a faceted plot
 
@@ -622,7 +622,7 @@ px.scatter(
 ```{.output}
 ```
 
-<embed src="files/fig-e66cf136932dc19445e25f40b24b0976.html" width=760 height=570>
+<embed src="files/fig-4c768042300126a5036f6030e77e82ca.html" width=760 height=570>
 
 ::: callout ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -667,7 +667,7 @@ px.box(
 ```{.output}
 ```
 
-<embed src="files/fig-5e13e6679992d1c62b1d1e95cc1df3a7.html" width=760 height=570>
+<embed src="files/fig-cb662fd5456e7ba3a2f715b1c532743f.html" width=760 height=570>
 
 We now have a box plot with colors corresponding to the scatter plots
 above, with an alphabetically ordered x axis and legend.
@@ -709,7 +709,7 @@ px.box(
 ```{.output}
 ```
 
-<embed src="files/fig-21d18d26e79d1d498aff6a15261b193b.html" width=760 height=570>
+<embed src="files/fig-ac638979a1395f3c5c1713823c592c78.html" width=760 height=570>
 
 A point cloud is now visible to the left of each box-and-whisker. We can
 see that plotly has spread the points out a bit along the x axis. This
@@ -744,7 +744,7 @@ fig.update_traces(marker={"opacity": 0.1})
 ```{.output}
 ```
 
-<embed src="files/fig-4cc90a420d913afaac4302941d3a1b5a.html" width=760 height=570>
+<embed src="files/fig-8067c433b0988141fa50353b2c8b1c73.html" width=760 height=570>
 
 With the points now semitransparent, it is possible to see separate
 populations among some genera, like *Dipodomys*.
@@ -772,7 +772,7 @@ fig.update_traces(marker={"opacity": 0.1})
 ```{.output}
 ```
 
-<embed src="files/fig-1c07f4de6dd15a54abeaf263e4e5f26e.html" width=760 height=570>
+<embed src="files/fig-cf133da71a4acc30b95bbed22b2337ca.html" width=760 height=570>
 
 This plot makes it easier to see identify complex distributions, like
 the bimodal distribution for *Chaetodipus*, that are visible but not
